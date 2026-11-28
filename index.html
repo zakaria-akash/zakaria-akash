@@ -461,13 +461,12 @@ body {
 <p><strong>Care Bangla Ltd.</strong> &nbsp;·&nbsp; Dhaka, Bangladesh</p>
 
 <ul>
-<li>Own the architecture and development of the company's <strong>healthcare platform</strong> end to end, across the <strong>Next.js/React</strong> frontend, <strong>Node.js</strong> API layer and <strong>MongoDB</strong> data tier</li>
-<li>Design and evolve the <strong>database schema and domain models</strong> — indexing, aggregation queries, file storage and backward-compatible migrations that preserve existing production data</li>
-<li>Build and maintain <strong>server-side APIs and business logic</strong> for service bookings, orders, recruitment workflows and third-party integrations, with request validation, authentication and <strong>role-based access control</strong></li>
-<li>Develop and extend the frontend <strong>component library and design system</strong>, delivering responsive, accessible and <strong>bilingual</strong> interfaces across all breakpoints</li>
-<li>Maintain the <strong>in-house CMS</strong> so non-technical staff retain full control of public content, media and page configuration without developer involvement</li>
-<li>Own <strong>technical SEO and site performance</strong> — structured data, metadata, canonicalisation, redirects, sitemaps and <strong>Core Web Vitals</strong> — safeguarding search rankings as the platform grows</li>
-<li>Deliver new features and integrations through the <strong>full lifecycle</strong>, from technical design and implementation to deployment, production support and documentation</li>
+<li>Own the company's <strong>healthcare platform</strong> end to end (<strong>Next.js/React</strong>, <strong>Node.js</strong> APIs, <strong>MongoDB</strong>), from design to deployment, support and docs</li>
+<li>Design <strong>database schemas</strong> and data models: indexing, aggregations, file storage and safe production migrations</li>
+<li>Build <strong>secure APIs</strong> for bookings, orders, recruitment and integrations, with validation, auth and <strong>RBAC</strong></li>
+<li>Develop a responsive, accessible, <strong>bilingual design system</strong> and an <strong>in-house CMS</strong> for non-technical staff</li>
+<li>Own <strong>technical SEO and performance</strong>: structured data, canonicals, redirects, sitemaps and <strong>Core Web Vitals</strong></li>
+<li>Run the <strong>Linux VPS</strong>: SSH/UFW/Fail2ban hardening, Nginx, TLS, systemd, MongoDB, backups, restore drills and rollbacks</li>
 </ul>
 
 </td>
@@ -570,17 +569,20 @@ body {
 <tr>
 <td width="50%">
 
-<h3>⚡ Betopia PulseGrid</h3>
-<p><strong>Corporate CMS &amp; Live-Chat Platform · Professional</strong></p>
+<h3>🫁 Oxygen Cylinder BD</h3>
+<p><strong>Medical-Equipment Commerce &amp; Content Platform · Professional</strong></p>
 
-<p>Corporate platform for an energy &amp; supply-chain business: marketing site, MongoDB-backed CMS with a section-based page editor, contact inbox, managed media and a persistent two-way live-chat channel.</p>
+<p>Replaced a live WordPress/WooCommerce store with a self-hosted <strong>Next.js 16</strong> platform: a buy / rent / refill storefront, guest cart with <strong>cash-on-delivery checkout</strong>, a Word-style block-document CMS for staff, privacy-first visitor analytics and a bilingual (EN/BN) interface. The live catalogue moved across with its URLs intact, and a strict legacy-URL resolver recovered ~180 old product addresses after the switch.</p>
+
+<p>I also ship and operate it on a self-managed <strong>Ubuntu VPS behind Cloudflare</strong> — Nginx + systemd + Next.js + MongoDB 8/GridFS — through a gated release pipeline (fresh backup, dependency audit, 103-test suite, production build, atomic switch) with automatic rollback, plus registry-driven sitemaps, JSON-LD on every page and editor-controlled custom schema.</p>
 
 <p>
-<a target="_blank" rel="noopener noreferrer" href="https://betopia-pulse-grid-fullstack.vercel.app/"><img src="https://img.shields.io/badge/Live%20App-00C7B7?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Live App"/></a>
-<a target="_blank" rel="noopener noreferrer" href="https://github.com/zakaria-akash/betopia-pulsegrid-full-stack-app"><img src="https://img.shields.io/badge/Case%20Study-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Case Study"/></a>
+<a target="_blank" rel="noopener noreferrer" href="https://www.oxygencylinderbd.com/"><img src="https://img.shields.io/badge/Production%20Website-059669?style=flat-square&amp;logo=linux&amp;logoColor=white" alt="Oxygen Cylinder BD production website"/></a>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/zakaria-akash/oxygen-cylinder-bd-public"><img src="https://img.shields.io/badge/Case%20Study-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Case Study"/></a>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/zakaria-akash/oxygen-cylinder-bd-public/blob/main/docs/WORDPRESS_MIGRATION.md"><img src="https://img.shields.io/badge/WordPress%20Migration-21759B?style=flat-square&amp;logo=wordpress&amp;logoColor=white" alt="WordPress Migration case study"/></a>
 </p>
 
-<p><code>Next.js 16</code> <code>React 19</code> <code>MongoDB</code> <code>GridFS</code> <code>Tailwind v4</code> <code>jose</code> <code>Framer Motion</code></p>
+<p><code>Next.js 16</code> <code>React 19</code> <code>TypeScript</code> <code>MongoDB 8</code> <code>Mongoose</code> <code>GridFS</code> <code>Ant Design</code> <code>Tiptap</code> <code>Zod</code> <code>JWT</code> <code>SEO / JSON-LD</code> <code>Bilingual EN/BN</code> <code>Cloudflare</code> <code>Nginx</code> <code>systemd</code></p>
 
 </td>
 <td width="50%">

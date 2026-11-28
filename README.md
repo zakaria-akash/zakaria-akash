@@ -53,14 +53,12 @@ I'm a **Full-Stack Web Developer** from Dhaka, Bangladesh with a passion for bui
 ### 🟣 Full Stack Web Developer &nbsp; `June 2026 – Present`
 **Care Bangla Ltd.** &nbsp;·&nbsp; Dhaka, Bangladesh
 
-- Own the architecture and development of the company's **healthcare platform** end to end, across the **Next.js/React** frontend, **Node.js** API layer and **MongoDB** data tier
-- Design and evolve the **database schema and domain models** — indexing, aggregation queries, file storage and backward-compatible migrations that preserve existing production data
-- Build and maintain **server-side APIs and business logic** for service bookings, orders, recruitment workflows and third-party integrations, with request validation, authentication and **role-based access control**
-- Develop and extend the frontend **component library and design system**, delivering responsive, accessible and **bilingual** interfaces across all breakpoints
-- Maintain the **in-house CMS** so non-technical staff retain full control of public content, media and page configuration without developer involvement
-- Own **technical SEO and site performance** — structured data, metadata, canonicalisation, redirects, sitemaps and **Core Web Vitals** — safeguarding search rankings as the platform grows
-- Deliver new features and integrations through the **full lifecycle**, from technical design and implementation to deployment, production support and documentation
-- Independently provision and maintain the application's **Linux VPS infrastructure**: SSH access control, UFW/Fail2ban hardening, Nginx reverse proxy, Let's Encrypt TLS, systemd services, native MongoDB administration, automated backups, restore drills and release rollback planning
+- Own the company's **healthcare platform** end to end (**Next.js/React**, **Node.js** APIs, **MongoDB**), from design to deployment, support and docs
+- Design **database schemas** and data models: indexing, aggregations, file storage and safe production migrations
+- Build **secure APIs** for bookings, orders, recruitment and integrations, with validation, auth and **RBAC**
+- Develop a responsive, accessible, **bilingual design system** and an **in-house CMS** for non-technical staff
+- Own **technical SEO and performance**: structured data, canonicals, redirects, sitemaps and **Core Web Vitals**
+- Run the **Linux VPS**: SSH/UFW/Fail2ban hardening, Nginx, TLS, systemd, MongoDB, backups, restore drills and rollbacks
 
 </td>
 </tr>
@@ -153,15 +151,18 @@ A high-frequency, event-driven commerce platform pairing consumer retail speed w
 <tr>
 <td width="50%">
 
-### ⚡ Betopia PulseGrid
-**Corporate CMS & Live-Chat Platform · Professional**
+### 🫁 Oxygen Cylinder BD
+**Medical-Equipment Commerce & Content Platform · Professional**
 
-Corporate platform for an energy & supply-chain business: marketing site, MongoDB-backed CMS with a section-based page editor, contact inbox, managed media and a persistent two-way live-chat channel.
+Replaced a live WordPress/WooCommerce store with a self-hosted **Next.js 16** platform: a buy / rent / refill storefront, guest cart with **cash-on-delivery checkout**, a Word-style block-document CMS for staff, privacy-first visitor analytics and a bilingual (EN/BN) interface. The live catalogue moved across with its URLs intact, and a strict legacy-URL resolver recovered ~180 old product addresses after the switch.
 
-[![Live App](https://img.shields.io/badge/Live%20App-00C7B7?style=flat-square&logo=vercel&logoColor=white)](https://betopia-pulse-grid-fullstack.vercel.app/)
-[![Case Study](https://img.shields.io/badge/Case%20Study-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/zakaria-akash/betopia-pulsegrid-full-stack-app)
+I also ship and operate it on a self-managed **Ubuntu VPS behind Cloudflare** — Nginx + systemd + Next.js + MongoDB 8/GridFS — through a gated release pipeline (fresh backup, dependency audit, 103-test suite, production build, atomic switch) with automatic rollback, plus registry-driven sitemaps, JSON-LD on every page and editor-controlled custom schema.
 
-`Next.js 16` `React 19` `MongoDB` `GridFS` `Tailwind v4` `jose` `Framer Motion`
+[![Production Website](https://img.shields.io/badge/Production%20Website-059669?style=flat-square&logo=linux&logoColor=white)](https://www.oxygencylinderbd.com/)
+[![Case Study](https://img.shields.io/badge/Case%20Study-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/zakaria-akash/oxygen-cylinder-bd-public)
+[![WordPress Migration](https://img.shields.io/badge/WordPress%20Migration-21759B?style=flat-square&logo=wordpress&logoColor=white)](https://github.com/zakaria-akash/oxygen-cylinder-bd-public/blob/main/docs/WORDPRESS_MIGRATION.md)
+
+`Next.js 16` `React 19` `TypeScript` `MongoDB 8` `Mongoose` `GridFS` `Ant Design` `Tiptap` `Zod` `JWT` `SEO / JSON-LD` `Bilingual EN/BN` `Cloudflare` `Nginx` `systemd`
 
 </td>
 <td width="50%">
