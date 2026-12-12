@@ -27,6 +27,7 @@
   --fg: #1f2328;
   --fg-muted: #59636e;
   --fg-subtle: #6e7781;
+  --fg-coffee: #4b3621;
   --accent: #0969da;
   --border: #d1d9e0;
   --border-soft: #e4e8ed;
@@ -113,10 +114,10 @@ a { color: var(--accent); text-decoration: none; }
   flex-wrap: wrap;
   gap: 1mm 3.5mm;
   font-size: 8.3pt;
-  color: var(--fg-muted);
+  color: var(--fg-coffee);
 }
 .hero .contact span { display: inline-flex; align-items: center; gap: 1mm; }
-.hero .contact a { color: var(--fg-muted); }
+.hero .contact a { color: var(--fg-coffee); }
 .avatar {
   width: 21mm;
   height: 21mm;
@@ -204,12 +205,15 @@ li::marker { color: var(--fg-subtle); }
 .job ul { font-size: 8.5pt; line-height: 1.48; }
 
 /* ---------- Projects ---------- */
-.projects { font-size: 0; }
+.projects {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 2mm;
+}
 .proj {
-  display: inline-block;
-  width: calc(50% - 1.2mm);
-  margin: 0 2mm 2mm 0;
-  vertical-align: top;
+  display: flex;
+  flex-direction: column;
   border: 1px solid var(--border);
   border-radius: 4px;
   padding: 1.3mm 1.9mm;
@@ -217,7 +221,6 @@ li::marker { color: var(--fg-subtle); }
   break-inside: avoid;
   page-break-inside: avoid;
 }
-.proj:nth-child(2n) { margin-right: 0; }
 .proj h3 {
   margin: 0 0 .35mm;
   font-size: 9.4pt;
@@ -242,6 +245,7 @@ li::marker { color: var(--fg-subtle); }
   gap: .7mm;
   margin-bottom: .6mm;
 }
+.proj .tags { margin-top: auto; }
 .lnk {
   font-size: 7.2pt;
   font-weight: 600;
@@ -271,8 +275,8 @@ li::marker { color: var(--fg-subtle); }
 }
 .chips { display: flex; flex-wrap: wrap; gap: .5mm; }
 .chip {
-  font-size: 6.6pt;
-  font-weight: 700;
+  font-size: 7.2pt;
+  font-weight: 800;
   letter-spacing: .04em;
   text-transform: uppercase;
   color: #fff;
@@ -286,7 +290,7 @@ li::marker { color: var(--fg-subtle); }
   background: #fff;
   color: #30363d;
   border: 1px solid #b7c0c9;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: .03em;
 }
 
@@ -331,10 +335,10 @@ table.edu td.center, table.edu th.center { text-align: center; }
 }
 .closing .line {
   font-size: 8.1pt;
-  color: var(--fg-muted);
+  color: var(--fg-coffee);
   margin-bottom: .6mm;
 }
-.closing .note { font-size: 7.7pt; color: var(--fg-subtle); font-style: italic; margin: 0; }
+.closing .note { font-size: 7.7pt; color: var(--fg-coffee); font-style: italic; margin: 0; }
 
 .sep { color: var(--border); margin: 0 1mm; }
 </style>
@@ -472,8 +476,7 @@ table.edu td.center, table.edu th.center { text-align: center; }
     <div class="proj">
       <h3><span class="emoji">🏥</span> Care Bangla</h3>
       <div class="sub">Full-Stack Healthcare Operations &amp; CMS Platform · Professional</div>
-      <p class="desc">Bilingual (EN/BN) healthcare platform unifying a public site, care-service bookings, medical-equipment commerce, a customer portal, an in-house staff CMS, and <strong>custom AI-powered admin tools</strong> — all sharing one domain model, media system and authorization boundary.</p>
-      <p class="desc">Designed and executed its native VPS deployment: <strong>Ubuntu 24.04 + Nginx + systemd + Next.js + MongoDB 8/GridFS</strong>, with service isolation, HTTPS, automated backups, restore testing and controlled rollback.</p>
+      <p class="desc">Built a bilingual healthcare platform combining care bookings, medical-equipment sales, a customer portal and staff CMS with shared data, media and access controls. Added <strong>AI-assisted admin tools</strong> and deployed it on Ubuntu with Next.js, MongoDB, Nginx, HTTPS, automated backups and rollback.</p>
       <div class="links">
         <a class="lnk demo" href="https://www.carebangla.com.bd/">Production Website</a>
         <a class="lnk src" href="https://github.com/zakaria-akash/care-bangla-group-web-application">Case Study</a>
@@ -485,7 +488,7 @@ table.edu td.center, table.edu th.center { text-align: center; }
     <div class="proj">
       <h3><span class="emoji">🫧</span> RapidMart</h3>
       <div class="sub">Real-Time B2B/B2C Commerce Platform</div>
-      <p class="desc">A high-frequency, event-driven commerce platform pairing consumer retail speed with industrial procurement logic — <strong>WebSocket</strong> price/stock ticks, an <strong>RFQ negotiation engine</strong>, tiered pricing and Stripe Payment Intents.</p>
+      <p class="desc">Built an event-driven B2B/B2C commerce platform pairing consumer retail with industrial procurement through live <strong>WebSocket</strong> price and stock updates, an <strong>RFQ negotiation engine</strong>, tiered pricing, and Stripe Payment Intents that keep availability current.</p>
       <div class="links">
         <a class="lnk demo" href="https://rapid-mart.netlify.app/">Live Demo</a>
         <a class="lnk src" href="https://github.com/zakaria-akash/rapid-mart">Source Code</a>
@@ -496,7 +499,7 @@ table.edu td.center, table.edu th.center { text-align: center; }
     <div class="proj">
       <h3><span class="emoji">🫁</span> Oxygen Cylinder BD</h3>
       <div class="sub">Medical-Equipment Commerce &amp; Content Platform · Professional</div>
-      <p class="desc">Replaced a live WordPress/WooCommerce store with a self-hosted <strong>Next.js 16</strong> platform (buy / rent / refill storefront, cash-on-delivery checkout, block-document CMS), migrated with URLs intact and run on an <strong>Ubuntu VPS behind Cloudflare</strong> with gated, auto-rollback releases.</p>
+      <p class="desc">Replaced a live WordPress/WooCommerce store with a self-hosted <strong>Next.js</strong> storefront for buying, renting and refilling medical equipment, including cash-on-delivery checkout and a staff CMS. Migrated the catalogue with URLs preserved and operate it on an <strong>Ubuntu VPS behind Cloudflare</strong> with gated releases and automatic rollback.</p>
       <div class="links">
         <a class="lnk demo" href="https://www.oxygencylinderbd.com/">Production Website</a>
         <a class="lnk src" href="https://github.com/zakaria-akash/oxygen-cylinder-bd-public">Case Study</a>
@@ -508,7 +511,7 @@ table.edu td.center, table.edu th.center { text-align: center; }
     <div class="proj">
       <h3><span class="emoji">👗</span> Fashion Mart</h3>
       <div class="sub">High-Fidelity Apparel Marketplace</div>
-      <p class="desc">A production-ready fashion storefront with dual-layer authentication, an isolated admin inventory portal, guest→user cart/wishlist merging, <strong>GridFS</strong> image streaming and an automated data-sync pipeline.</p>
+      <p class="desc">Built a production-ready apparel marketplace with dual-layer authentication, isolated admin inventory, guest-to-user cart and wishlist merging, <strong>GridFS</strong> image delivery, and automated catalogue sync. It combines secure shopper accounts with separate operational controls and reliable product-image streaming.</p>
       <div class="links">
         <a class="lnk demo" href="https://fashion-mart-website.vercel.app">Live Demo</a>
         <a class="lnk src" href="https://github.com/zakaria-akash/fashion-mart-website">Source Code</a>
